@@ -1,0 +1,6 @@
+fatal: not a git repository (or any of the parent directories): .git
+---STATUS---
+fatal: not a git repository (or any of the parent directories): .git
+---REMOTE---
+fatal: not a git repository (or any of the parent directories): .git
+---BRANCH---

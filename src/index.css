@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 230 33% 97%;
+    --foreground: 233 32% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 233 32% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 233 32% 14%;
+    --primary: 238 57% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 228 32% 94%;
+    --secondary-foreground: 233 22% 24%;
+    --muted: 228 30% 95%;
+    --muted-foreground: 231 16% 44%;
+    --accent: 230 36% 93%;
+    --accent-foreground: 233 26% 22%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 230 25% 88%;
+    --input: 230 25% 88%;
+    --ring: 238 57% 42%;
+    --radius: 0.95rem;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 233 28% 20%;
+    --sidebar-primary: 238 57% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 230 33% 96%;
+    --sidebar-accent-foreground: 233 26% 22%;
+    --sidebar-border: 230 25% 88%;
+    --sidebar-ring: 238 57% 42%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Manrope", "Segoe UI", sans-serif;
+    background-image:
+      radial-gradient(circle at 10% 8%, rgb(99 102 241 / 0.08), transparent 26%),
+      radial-gradient(circle at 90% 14%, rgb(79 70 229 / 0.07), transparent 24%),
+      linear-gradient(180deg, rgb(247 247 252 / 0.98), rgb(243 244 251 / 0.98));
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Sora", "Manrope", sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  [data-slot="card"] {
+    backdrop-filter: blur(14px);
+    box-shadow:
+      0 24px 42px -34px rgb(67 76 124 / 0.35),
+      0 1px 0 rgb(255 255 255 / 0.85) inset;
+  }
+
+  [data-slot="button"] {
+    letter-spacing: 0.01em;
+  }
+}

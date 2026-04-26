@@ -1,0 +1,9 @@
+export const LOGIN_PATH = "/login";
+export const DASHBOARD_PATH = "/dashboard";
+export const ADMIN_PATH = "/admin";
+export const CONFIG_PATH = "/config";
+export const SKILLS_PATH = "/skills";
+export const PROFILE_PATH = "/profile";
+export const RISK_PATH = "/risk";
+export const OPPORTUNITIES_PATH = "/opportunities";
+export const DATA_UPLOAD_PATH = "/data-upload";
